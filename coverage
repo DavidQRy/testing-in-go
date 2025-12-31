@@ -1,0 +1,4 @@
+mode: set
+testing-in-go/main.go:3.14,5.2 0 0
+testing-in-go/mathutil/mathutil.go:3.24,5.2 1 1
+testing-in-go/mathutil/mathutil.go:7.24,9.2 1 0
